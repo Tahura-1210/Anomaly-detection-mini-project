@@ -1,29 +1,43 @@
-# --- Python Specific ---
+# --- Python & Environment ---
 __pycache__/
 *.py[cod]
 *$py.class
-.venv/
 venv/
-ENV/
+env/
+.env
+.venv/
+build/
+dist/
+*.egg-info/
 
-# --- Data and Large Files (Recommended for your project) ---
-# These folders in your screenshot often contain large files that slow down GitHub
+# --- Machine Learning & Data ---
+# Scikit-learn models and Joblib dumps (often >100MB)
+*.joblib
+*.pkl
+*.npy
+*.npz
+
+# Folders from your screenshot that likely contain large CSVs/logs
 data/
 csv_output/
 outputs/
 
-# --- Scikit-learn / Joblib ---
-# Ignore serialized model files (they are usually too large for Git)
-*.joblib
-*.pkl
-*.pth
-
-# --- Streamlit ---
+# --- Web Frameworks ---
+# Streamlit
 .streamlit/
+# Flask/FastAPI
+instance/
+.pytest_cache/
+htmlcov/
 
-# --- OS Specific ---
+# --- OS & IDE ---
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
+*.log
 
-# --- Environment Variables ---
-.env
+# --- Large Archive files ---
+*.zip
+*.tar.gz
+*.rar
