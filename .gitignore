@@ -1,0 +1,29 @@
+# --- Python Specific ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# --- Data and Large Files (Recommended for your project) ---
+# These folders in your screenshot often contain large files that slow down GitHub
+data/
+csv_output/
+outputs/
+
+# --- Scikit-learn / Joblib ---
+# Ignore serialized model files (they are usually too large for Git)
+*.joblib
+*.pkl
+*.pth
+
+# --- Streamlit ---
+.streamlit/
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+
+# --- Environment Variables ---
+.env
